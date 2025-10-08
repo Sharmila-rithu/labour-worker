@@ -1,0 +1,20 @@
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner sc = new java.util.Scanner(System.in);
+
+        System.out.print("Enter number of workers: ");
+        int workers = sc.nextInt();
+
+        System.out.print("Enter power per worker (units/hour): ");
+        double power = sc.nextDouble();
+
+        System.out.print("Enter time (hours): ");
+        double time = sc.nextDouble();
+
+        double totalWork = workers * power * time;
+
+        System.out.println("✅ Total work done: " + totalWork + " units");
+
+        sc.close();
+    }
+}
